@@ -1,0 +1,332 @@
+{
+  "format": 1,
+  "game": "zzz",
+  "updated": "2026-12-13",
+  "folders": [
+    {
+      "id": "alice",
+      "path": "Characters/Alice",
+      "character": "alice"
+    },
+    {
+      "id": "anby",
+      "path": "Characters/Anby",
+      "character": "anby"
+    },
+    {
+      "id": "anton",
+      "path": "Characters/Anton",
+      "character": "anton"
+    },
+    {
+      "id": "aria",
+      "path": "Characters/Aria",
+      "character": "aria"
+    },
+    {
+      "id": "astra_yao",
+      "path": "Characters/Astra Yao",
+      "character": "astra_yao"
+    },
+    {
+      "id": "banyue",
+      "path": "Characters/Banyue",
+      "character": "banyue"
+    },
+    {
+      "id": "belle",
+      "path": "Characters/Belle",
+      "character": "belle"
+    },
+    {
+      "id": "ben",
+      "path": "Characters/Ben",
+      "character": "ben"
+    },
+    {
+      "id": "billy",
+      "path": "Characters/Billy",
+      "character": "billy"
+    },
+    {
+      "id": "burnice",
+      "path": "Characters/Burnice",
+      "character": "burnice"
+    },
+    {
+      "id": "caesar",
+      "path": "Characters/Caesar",
+      "character": "caesar"
+    },
+    {
+      "id": "cissia",
+      "path": "Characters/Cissia",
+      "character": "cissia"
+    },
+    {
+      "id": "claret",
+      "path": "Characters/Claret",
+      "character": "claret"
+    },
+    {
+      "id": "corin",
+      "path": "Characters/Corin",
+      "character": "corin"
+    },
+    {
+      "id": "dialyn",
+      "path": "Characters/Dialyn",
+      "character": "dialyn"
+    },
+    {
+      "id": "ellen",
+      "path": "Characters/Ellen",
+      "character": "ellen"
+    },
+    {
+      "id": "evelyn",
+      "path": "Characters/Evelyn",
+      "character": "evelyn"
+    },
+    {
+      "id": "grace",
+      "path": "Characters/Grace",
+      "character": "grace"
+    },
+    {
+      "id": "harumasa",
+      "path": "Characters/Harumasa",
+      "character": "harumasa"
+    },
+    {
+      "id": "hugo",
+      "path": "Characters/Hugo",
+      "character": "hugo"
+    },
+    {
+      "id": "jane_doe",
+      "path": "Characters/Jane Doe",
+      "character": "jane_doe"
+    },
+    {
+      "id": "ju_fufu",
+      "path": "Characters/Ju Fufu",
+      "character": "ju_fufu"
+    },
+    {
+      "id": "koleda",
+      "path": "Characters/Koleda",
+      "character": "koleda"
+    },
+    {
+      "id": "komano_manato",
+      "path": "Characters/Komano Manato",
+      "character": "komano_manato"
+    },
+    {
+      "id": "lighter",
+      "path": "Characters/Lighter",
+      "character": "lighter"
+    },
+    {
+      "id": "lucia",
+      "path": "Characters/Lucia",
+      "character": "lucia"
+    },
+    {
+      "id": "lucy",
+      "path": "Characters/Lucy",
+      "character": "lucy"
+    },
+    {
+      "id": "lycaon",
+      "path": "Characters/Lycaon",
+      "character": "lycaon"
+    },
+    {
+      "id": "miyabi",
+      "path": "Characters/Miyabi",
+      "character": "miyabi"
+    },
+    {
+      "id": "nangong_yu",
+      "path": "Characters/Nangong Yu",
+      "character": "nangong_yu"
+    },
+    {
+      "id": "nekomata",
+      "path": "Characters/Nekomata",
+      "character": "nekomata"
+    },
+    {
+      "id": "nicole",
+      "path": "Characters/Nicole",
+      "character": "nicole"
+    },
+    {
+      "id": "norma",
+      "path": "Characters/Norma",
+      "character": "norma"
+    },
+    {
+      "id": "orphie",
+      "path": "Characters/Orphie",
+      "character": "orphie"
+    },
+    {
+      "id": "pan_yinhu",
+      "path": "Characters/Pan Yinhu",
+      "character": "pan_yinhu"
+    },
+    {
+      "id": "phoenix",
+      "path": "Characters/Phoenix",
+      "character": "phoenix"
+    },
+    {
+      "id": "piper",
+      "path": "Characters/Piper",
+      "character": "piper"
+    },
+    {
+      "id": "promeia",
+      "path": "Characters/Promeia",
+      "character": "promeia"
+    },
+    {
+      "id": "pulchra",
+      "path": "Characters/Pulchra",
+      "character": "pulchra"
+    },
+    {
+      "id": "pyrois",
+      "path": "Characters/Pyrois",
+      "character": "pyrois"
+    },
+    {
+      "id": "qingyi",
+      "path": "Characters/Qingyi",
+      "character": "qingyi"
+    },
+    {
+      "id": "remielle",
+      "path": "Characters/Remielle",
+      "character": "remielle"
+    },
+    {
+      "id": "rina",
+      "path": "Characters/Rina",
+      "character": "rina"
+    },
+    {
+      "id": "rokudo",
+      "path": "Characters/Rokudo",
+      "character": "rokudo"
+    },
+    {
+      "id": "roxy",
+      "path": "Characters/Roxy",
+      "character": "roxy"
+    },
+    {
+      "id": "seed",
+      "path": "Characters/Seed",
+      "character": "seed"
+    },
+    {
+      "id": "seth",
+      "path": "Characters/Seth",
+      "character": "seth"
+    },
+    {
+      "id": "severian",
+      "path": "Characters/Severian",
+      "character": "severian"
+    },
+    {
+      "id": "sigrid",
+      "path": "Characters/Sigrid",
+      "character": "sigrid"
+    },
+    {
+      "id": "soldier_0_anby",
+      "path": "Characters/Soldier 0 Anby",
+      "character": "soldier_0_anby"
+    },
+    {
+      "id": "soldier_11",
+      "path": "Characters/Soldier 11",
+      "character": "soldier_11"
+    },
+    {
+      "id": "soukaku",
+      "path": "Characters/Soukaku",
+      "character": "soukaku"
+    },
+    {
+      "id": "sunna",
+      "path": "Characters/Sunna",
+      "character": "sunna"
+    },
+    {
+      "id": "trigger",
+      "path": "Characters/Trigger",
+      "character": "trigger"
+    },
+    {
+      "id": "velina",
+      "path": "Characters/Velina",
+      "character": "velina"
+    },
+    {
+      "id": "vivian",
+      "path": "Characters/Vivian",
+      "character": "vivian"
+    },
+    {
+      "id": "wise",
+      "path": "Characters/Wise",
+      "character": "wise"
+    },
+    {
+      "id": "yanagi",
+      "path": "Characters/Yanagi",
+      "character": "yanagi"
+    },
+    {
+      "id": "ye_shunguang",
+      "path": "Characters/Ye Shunguang",
+      "character": "ye_shunguang"
+    },
+    {
+      "id": "yidhari",
+      "path": "Characters/Yidhari",
+      "character": "yidhari"
+    },
+    {
+      "id": "yixuan",
+      "path": "Characters/Yixuan",
+      "character": "yixuan"
+    },
+    {
+      "id": "yutane",
+      "path": "Characters/Yutane",
+      "character": "yutane"
+    },
+    {
+      "id": "yuzuha",
+      "path": "Characters/Yuzuha",
+      "character": "yuzuha"
+    },
+    {
+      "id": "zhao",
+      "path": "Characters/Zhao",
+      "character": "zhao"
+    },
+    {
+      "id": "zhu_yuan",
+      "path": "Characters/Zhu Yuan",
+      "character": "zhu_yuan"
+    }
+  ]
+}

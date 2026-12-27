@@ -1,0 +1,32 @@
+name: moe_ui
+description: Flutter widgets shared by the desktop and mobile apps (theme, color settings, error notices).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  moe_core:
+    path: ../moe_core
+  moe_protocol:
+    path: ../moe_protocol
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Inter (SIL Open Font License, fonts/OFL.txt), one file for all weights.
+  assets:
+    - fonts/OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter.ttf

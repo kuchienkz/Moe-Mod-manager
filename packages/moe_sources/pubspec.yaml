@@ -1,0 +1,18 @@
+name: moe_sources
+description: Mod sources for Moe Mod Manager - browse, item details, direct download and update checks behind one interface. GameBanana is the first source. Uses dart:io.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  crypto: ^3.0.8
+  moe_core:
+    path: ../moe_core
+  path: ^1.9.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

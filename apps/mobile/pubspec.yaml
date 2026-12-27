@@ -1,0 +1,38 @@
+name: moe_mobile
+description: Moe Mod Manager remote for Android. Controls the desktop app over LAN and queues actions while offline.
+publish_to: none
+version: 0.1.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  flutter_secure_storage: ^11.2.0
+  material_ui: ^1.1.0
+  moe_core:
+    path: ../../packages/moe_core
+  moe_protocol:
+    path: ../../packages/moe_protocol
+  moe_sources:
+    path: ../../packages/moe_sources
+  moe_sync:
+    path: ../../packages/moe_sync
+  moe_ui:
+    path: ../../packages/moe_ui
+  nsd: ^5.0.1
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  qr_code_scanner_plus: ^2.5.0
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

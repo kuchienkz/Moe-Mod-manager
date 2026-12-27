@@ -1,0 +1,16 @@
+name: moe_protocol
+description: Desktop <-> mobile sync protocol for Moe Mod Manager (messages, commands, results).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  moe_core:
+    path: ../moe_core
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

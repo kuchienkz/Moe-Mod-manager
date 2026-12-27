@@ -1,0 +1,17 @@
+name: moe_preview
+description: Builds mod previews for Moe Mod Manager - one image per hotkey look, drawn from the mod's own meshes and textures. Uses dart:io.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  moe_core:
+    path: ../moe_core
+  path: ^1.9.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

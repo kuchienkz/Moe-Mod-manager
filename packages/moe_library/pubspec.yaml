@@ -1,0 +1,17 @@
+name: moe_library
+description: Desktop-side mod library for Moe Mod Manager - scanning, journaled file operations, folder watching. Uses dart:io.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  moe_core:
+    path: ../moe_core
+  path: ^1.9.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

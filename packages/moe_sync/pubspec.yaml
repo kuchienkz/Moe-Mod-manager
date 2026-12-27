@@ -1,0 +1,23 @@
+name: moe_sync
+description: LAN link between the Moe Mod Manager desktop and phone - TLS server, pairing, state sync, pinned client. Uses dart:io.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  basic_utils: ^5.8.2
+  crypto: ^3.0.8
+  cryptography: ^2.9.0
+  moe_core:
+    path: ../moe_core
+  moe_protocol:
+    path: ../moe_protocol
+  path: ^1.9.1
+  web: ^1.1.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

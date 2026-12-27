@@ -1,0 +1,20 @@
+name: moe_core
+description: Pure-Dart domain logic for Moe Mod Manager (games, mods, 3DMigoto ini parsing).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+# Not a Flutter package, but the apps bundle these files with it.
+flutter:
+  assets:
+    - games/genshin/characters.json
+    - games/genshin/game.json
+    - games/zzz/characters.json
+    - games/zzz/game.json

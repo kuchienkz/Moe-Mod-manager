@@ -1,0 +1,36 @@
+name: moe_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - apps/desktop
+  - apps/mobile
+  - packages/moe_core
+  - packages/moe_library
+  - packages/moe_preview
+  - packages/moe_protocol
+  - packages/moe_sources
+  - packages/moe_sync
+  - packages/moe_ui
+dev_dependencies:
+  rps: ^0.11.0
+
+# Shortcuts: `dart run rps <name>`. See README "Builds".
+scripts:
+  build:
+    web:
+      $script: cd apps/mobile; flutter build web --release --base-href /web/ --no-web-resources-cdn
+      $description: Phone app as a web build (served at /web/)
+    apk:
+      $script: cd apps/mobile; flutter build apk --release
+      $description: Phone app for Android
+    windows:
+      $script: cd apps/desktop; flutter build windows --release
+      $description: Desktop app for Windows
+    all:
+      $before: rps build web
+      $script: rps build apk
+      $after: rps build windows
+      $description: web, then apk, then windows (needs Windows + Android SDK)

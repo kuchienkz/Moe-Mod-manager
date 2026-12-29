@@ -16,6 +16,7 @@ import '../state/link.dart';
 import '../state/theme.dart';
 import '../state/viewed_game.dart';
 import 'install_app.dart';
+import 'privacy_policy.dart';
 
 /// First run (or after unpairing): scan the PC's code, or paste its link.
 class PairScreen extends ConsumerStatefulWidget {
@@ -175,6 +176,10 @@ class _PairScreenState extends ConsumerState<PairScreen> {
           onPressed: _busy
               ? null
               : () => ref.read(demoModeProvider.notifier).set(true),
+        ),
+        _QuietButton(
+          'Privacy policy',
+          onPressed: () => openPrivacyPolicy(context, ref),
         ),
       ],
     );

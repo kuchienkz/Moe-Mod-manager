@@ -4,6 +4,13 @@ Mod manager for 3DMigoto/XXMI games (Genshin Impact, Zenless Zone Zero).
 Windows desktop app plus a remote for Android and the browser that works over
 LAN and queues changes while the PC is away.
 
+## Download
+
+The Windows app is on the [Releases page](https://github.com/kuchienkz/Moe-Mod-manager/releases/latest):
+unpack the zip into a folder of its own and start `moe_desktop.exe`. It needs
+64-bit Windows 10 or 11. The browser remote is included; to use it, turn on
+"Web remote" under Settings, Phone and browsers.
+
 ## Layout
 
 | Path | What |

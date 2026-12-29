@@ -20,7 +20,7 @@ The app sends your changes, the name you give the phone and a random ID to Moe M
 
 ## What goes to other companies
 
-- **The mod website.** When you use Find, the app loads mods and pictures from mod website. As with any website you visit, it receives your IP address, what you search for and which pages you open. What it does with them is up to its own privacy policy.
+- **The mod website.** When you use Find, the app loads mods and pictures from the mod website. As with any website you visit, it receives your IP address, what you search for and which pages you open. What it does with them is up to its own privacy policy.
 
 These connections are encrypted.
 

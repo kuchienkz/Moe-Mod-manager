@@ -13,6 +13,7 @@ import '../state/sources.dart';
 import 'install_app.dart';
 import 'mods_screen.dart';
 import 'phone_colors.dart';
+import 'privacy_policy.dart';
 import 'profiles_sheet.dart';
 
 /// Profiles, the PC this phone is paired with, colors and the version.
@@ -133,6 +134,15 @@ class _MoreScreenState extends ConsumerState<MoreScreen> {
                     onPressed: () => ref.read(matureProvider.notifier).lock(),
                     child: const Text('Hide setting'),
                   ),
+                ),
+              // The policy is about the Android app, not the web remote.
+              if (!kIsWeb)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: const Text('Privacy policy'),
+                  subtitle: const Text('Opens in your browser.'),
+                  trailing: const MoeIcon(MoeIcons.openOutside),
+                  onTap: () => openPrivacyPolicy(context, ref),
                 ),
               ListTile(
                 contentPadding: EdgeInsets.zero,

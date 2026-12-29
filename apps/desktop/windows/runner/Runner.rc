@@ -90,10 +90,10 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.moemods" "\0"
-            VALUE "FileDescription", "moe_desktop" "\0"
+            VALUE "FileDescription", "Moe Mod Manager" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "moe_desktop" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.moemods. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Kuchienkz. GNU GPL version 3." "\0"
             VALUE "OriginalFilename", "moe_desktop.exe" "\0"
             VALUE "ProductName", "moe_desktop" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"

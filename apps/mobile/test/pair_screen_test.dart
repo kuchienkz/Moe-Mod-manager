@@ -10,6 +10,7 @@ import 'package:moe_mobile/platform/store.dart';
 import 'package:moe_mobile/state/demo.dart';
 import 'package:moe_mobile/state/link.dart';
 import 'package:moe_mobile/ui/pair_screen.dart';
+import 'package:moe_mobile/ui/privacy_policy.dart';
 import 'package:moe_protocol/moe_protocol.dart';
 import 'package:moe_sync/moe_sync.dart';
 import 'package:qr_code_scanner_plus/qr_code_scanner_plus.dart';
@@ -63,13 +64,18 @@ Future<void> main() async {
     Widget page, {
     Size size = const Size(390, 844),
     double textScale = 1,
+    Future<bool> Function(Uri url)? openPage,
   }) async {
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     tester.platformDispatcher.textScaleFactorTestValue = textScale;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearAllTestValues);
-    final c = ProviderContainer();
+    final c = ProviderContainer(
+      overrides: [
+        if (openPage != null) webPageOpenerProvider.overrideWithValue(openPage),
+      ],
+    );
     addTearDown(c.dispose);
     await tester.pumpWidget(
       UncontrolledProviderScope(
@@ -281,6 +287,34 @@ Future<void> main() async {
       await tester.pumpAndSettle();
       expect(find.text('Scan code'), findsOneWidget);
     });
+  });
+
+  testWidgets('the privacy policy opens before pairing', (tester) async {
+    final opened = <Uri>[];
+    await show(
+      tester,
+      const PairScreen(),
+      openPage: (url) async {
+        opened.add(url);
+        return true;
+      },
+    );
+    await press(tester, 'Privacy policy');
+    await tester.pumpAndSettle();
+    expect(opened, [privacyPolicyUrl]);
+    expect(find.byType(SnackBar), findsNothing);
+  });
+
+  testWidgets('without a browser, the policy address is shown', (tester) async {
+    await show(
+      tester,
+      const Scaffold(body: PairScreen()),
+      openPage: (_) async => throw PlatformException(code: 'none'),
+    );
+    await press(tester, 'Privacy policy');
+    await tester.pumpAndSettle();
+    expect(find.textContaining('$privacyPolicyUrl'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 30));
   });
 
   testWidgets('"Try without a PC" opens the demo', (tester) async {

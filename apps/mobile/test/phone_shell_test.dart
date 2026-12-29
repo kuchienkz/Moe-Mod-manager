@@ -11,6 +11,7 @@ import 'package:moe_mobile/state/outbox.dart';
 import 'package:moe_mobile/state/remote.dart';
 import 'package:moe_mobile/state/sources.dart';
 import 'package:moe_mobile/ui/phone_shell.dart';
+import 'package:moe_mobile/ui/privacy_policy.dart';
 import 'package:moe_protocol/moe_protocol.dart';
 import 'package:moe_sync/moe_sync.dart';
 import 'package:moe_ui/moe_ui.dart';
@@ -108,7 +109,10 @@ Future<void> main() async {
     await server.stop();
   });
 
+  final opened = <Uri>[];
+
   Future<void> open(WidgetTester tester, Size size) async {
+    opened.clear();
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -117,6 +121,10 @@ Future<void> main() async {
         overrides: [
           syncClientProvider.overrideWith((_) async => client),
           remoteProvider.overrideWith((_) async => remote),
+          webPageOpenerProvider.overrideWithValue((url) async {
+            opened.add(url);
+            return true;
+          }),
         ],
         child: MaterialApp(home: PhoneShell(client: client)),
       ),
@@ -187,6 +195,15 @@ Future<void> main() async {
     expect((off.modId, off.enabled), ('b', false));
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 30));
+  });
+
+  testWidgets('More opens the privacy policy', (tester) async {
+    await open(tester, const Size(390, 1600));
+    await tester.tap(find.text('More'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Privacy policy'));
+    await tester.pumpAndSettle();
+    expect(opened, [privacyPolicyUrl]);
   });
 
   testWidgets('version taps offer the setting without a word', (tester) async {
